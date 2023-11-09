@@ -29,6 +29,7 @@
 **Project Status**: 
 
 **Front-End**:
+
 ![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_1.png)
 ![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_3.png)
 ![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_4.png)
@@ -36,18 +37,26 @@
 ![Screenshot 5](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_7.png)
 
 
+**Back-End**: [Video 1](https://drive.google.com/drive/folders/1BGbxoORbtW5C9vFv_1hc8vBEA0r0OAkZ)
 
+![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/appointment_form.png)
+![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/wrong_mail.png)
+![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/wrong_mail_warning.png)
+![Screenshot 4](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/after_submit.png)
+![Screenshot 5](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/auth_email.png)
+![Screenshot 6](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/after_auth.png)
+![Screenshot 7](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/if_wrong_auth.png)
+![Screenshot 8](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/if_wrong_auth.png)
+![Screenshot 9](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/information_mail.jpg)
 
- **Sprint Review katılımcıları:** 
-- Hamdi Ekiz, Makbule Tomay, Sefercan Durmuş, Yağmur Çağla Öztürk
+ **Sprint Review Participants:** 
+- Hamdi Ekiz, Ömer Sarıçam, Muhammed Yasir Güneş, Abdullah Enes Patır, Berkehan Burak Şahin
   
  **Sprint Review**: 
-- Tur bazlı hareket mekaniği kodlandı. Üç boyutlu dünyalar ve oyun giriş ekranı gelişme aşamasında. Karakterin hareket mekaniği kodlandı. Sahneler arası geçiş mekaniği sorunu çözüldü.
-- 150 puanlık backlog tamamlandı.
-
-**Alınan kararlar**: 
-- Oyuna eklenebilecek detaylar konuşuldu. Üç boyutlu dünyaların daha küçük olarak tasarlanmasına karar verildi.
+- At the end of this sprint, the web interface that the user sees was finished. Additionally, the back-end part of the form filled out by the user was completed.
+- 90 point story points has been completed.
 
   
  **Sprint Retrospective:**
-- Ekip içi iletişim sınavlar ve kişisel sebeplerden dolayı kopuktu. Ekip içi iletişimin arttırılması gerektiğine vurgu yapıldı. 
+- It was emphasized that communication within the team should continue in this way.
+- It was emphasized that the to-do, in progress and done sections on the Kanban board should be filled in on time.
