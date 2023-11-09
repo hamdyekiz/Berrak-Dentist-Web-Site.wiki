@@ -65,8 +65,6 @@
 
 ## Sprint 2
 
-## Sprint 1
-
 **Sprint Notes**: 
 - On the front-end side, it was decided to complete the site's admin login page and starting admin panel page.
 - On the back-end side, it is decided to complete the admin login section (account login, I forgot my password, etc.).,
