@@ -60,3 +60,5 @@
  **Sprint Retrospective:**
 - It was emphasized that communication within the team should continue in this way.
 - It was emphasized that the to-do, in progress and done sections on the Kanban board should be filled in on time.
+
+## Sprint 2
