@@ -33,8 +33,9 @@
 ![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_1.png)
 ![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_3.png)
 ![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_4.png)
-![Screenshot 4](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_6.png)
-![Screenshot 5](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_7.png)
+![Screenshot 4](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_5.png)
+![Screenshot 5](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_6.png)
+![Screenshot 6](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_7.png)
 
 
 **Back-End**: [Video](https://drive.google.com/file/d/14-i6foX32_KVqSTocfp21tUiu-15Us4h/view?usp=sharing)
