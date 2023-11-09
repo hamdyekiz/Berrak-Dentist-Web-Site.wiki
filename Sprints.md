@@ -115,16 +115,16 @@
 ![Screenshot 8]()
 ![Screenshot 9]()
 
- **Sprint Review Participants:** 
+**Sprint Review Participants:** 
 - 
   
- **Sprint Review**: 
+**Sprint Review**: 
 - 
 - 
  
- **Sprint Retrospective:**
+**Sprint Retrospective:**
 - 
 - 
 
- **Additional Notes:**
+**Additional Notes:**
 - You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
