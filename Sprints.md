@@ -28,7 +28,7 @@
 
 **Project Status**: 
 
-**Front-End**:
+**Front-End**: [Video]()
 
 ![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_1.png)
 ![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Front-End%20Files/Screenshot_3.png)
@@ -56,9 +56,77 @@
 - At the end of this sprint, the web interface that the user sees was finished. Additionally, the back-end part of the form filled out by the user was completed.
 - 90 point story points has been completed.
 
-  
  **Sprint Retrospective:**
 - It was emphasized that communication within the team should continue in this way.
 - It was emphasized that the to-do, in progress and done sections on the Kanban board should be filled in on time.
 
+ **Additional Notes:**
+- You can find more images and files of the first sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/First%20Sprint%20Files).
+
 ## Sprint 2
+
+## Sprint 1
+
+**Sprint Notes**: 
+- On the front-end side, it was decided to complete the site's admin login page and starting admin panel page.
+- On the back-end side, it is decided to complete the admin login section (account login, I forgot my password, etc.).,
+- Our main goal for this sprint is finishing admin panel login page front end and back-end parts. Also starting front-end of the admin panel page.
+- Also integrating the front-end and back-end parts we did in the first sprint.
+
+**Story point estimated to be completed within this sprint**: 90 points
+
+**Point Completion Logic**: We decided to complete a 105-story point in this sprint. Because we easily completed the 90-story point in the first sprint. In addition, our midterm exams will start in the 3rd sprint of our project and it will not be possible to complete enough story points in that sprint. That's why we decided to complete more story points in this sprint compared to the previous sprint.
+
+**Daily Scrum**: 
+![Sprint 1 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+
+**Sprint Backlog**: 
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
+
+**Burndown Chart**: 
+![Burndown Chart]()
+
+**Burnup Chart**: 
+![Burnup Chart]()
+[Burnup PDF]()
+
+**Cumulative Flow Diagram**: 
+![Cumulative Flow Diagram]()
+
+
+**Project Status**: 
+
+**Front-End**:
+
+![Screenshot 1])
+![Screenshot 2]()
+![Screenshot 3]()
+![Screenshot 4]()
+![Screenshot 5]()
+
+
+**Back-End**: [Video]()
+
+![Screenshot 1]()
+![Screenshot 2]()
+![Screenshot 3]()
+![Screenshot 4]()
+![Screenshot 5]()
+![Screenshot 6]()
+![Screenshot 7]()
+![Screenshot 8]()
+![Screenshot 9]()
+
+ **Sprint Review Participants:** 
+- 
+  
+ **Sprint Review**: 
+- 
+- 
+ 
+ **Sprint Retrospective:**
+- 
+- 
+
+ **Additional Notes:**
+- You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
