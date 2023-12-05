@@ -129,3 +129,70 @@
 
 **Additional Notes:**
 - You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
+
+## Sprint 3
+
+**Sprint Notes**: 
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+
+**Story point estimated to be completed within this sprint**: 105 points
+
+**Point Completion Logic**: lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+
+
+**Daily Scrum**: 
+![Sprint 1 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+
+**Sprint Backlog**: 
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
+
+**Burndown Chart**: 
+![Burndown Chart]()
+
+**Burnup Chart**: 
+![Burnup Chart]()
+[Burnup PDF]()
+
+**Cumulative Flow Diagram**: 
+![Cumulative Flow Diagram]()
+
+
+**Project Status**: 
+
+**Front-End**:(https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
+
+![Screenshot 1]()
+![Screenshot 2]()
+![Screenshot 3]()
+![Screenshot 4]()
+![Screenshot 5]()
+
+
+**Back-End**: [Video]()
+
+![Screenshot 1]()
+![Screenshot 2]()
+![Screenshot 3]()
+![Screenshot 4]()
+![Screenshot 5]()
+![Screenshot 6]()
+![Screenshot 7]()
+![Screenshot 8]()
+![Screenshot 9]()
+
+**Sprint Review Participants:** 
+- lorem ipsum
+  
+**Sprint Review**: 
+- lorem ipsum
+- lorem ipsum
+ 
+**Sprint Retrospective:**
+- lorem ipsum
+- lorem ipsum
+
+**Additional Notes:**
+- You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
