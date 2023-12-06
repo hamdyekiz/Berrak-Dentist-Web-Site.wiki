@@ -72,9 +72,9 @@
 - Our main goal for this sprint is finishing admin panel login page front end and back-end parts. Also starting front-end of the admin panel page.
 - Also integrating the front-end and back-end parts we did in the first sprint.
 
-**Story point estimated to be completed within this sprint**: 105 points
+**Story point estimated to be completed within this sprint**: 98 points
 
-**Point Completion Logic**: We decided to complete a 105-story point in this sprint. Because we easily completed the 90-story point works in the first sprint. So that we decided to complete total of 105 story point works. In addition, our midterm exams will start in the 3rd sprint of our project and it will not be possible to complete enough story points in that sprint. That's why we decided to complete more story points in this sprint compared to the previous sprint.
+**Point Completion Logic**: We decided to complete a 98-story point in this sprint. Because we easily completed the 90-story point works in the first sprint. So that we decided to complete total of 98 story point works. In addition, our midterm exams will start in the 3rd sprint of our project and it will not be possible to complete enough story points in that sprint. That's why we decided to complete more story points in this sprint compared to the previous sprint.
 
 **Daily Scrum**: 
 ![Sprint 1 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
@@ -138,7 +138,7 @@
 - lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 - lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 
-**Story point estimated to be completed within this sprint**: 105 points
+**Story point estimated to be completed within this sprint**: 98 points
 
 **Point Completion Logic**: lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 
