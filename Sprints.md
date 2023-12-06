@@ -95,7 +95,7 @@
 
 **Project Status**: 
 
-**Front-End**:(https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
+**Front-End**:[Video](https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
 
 ![Screenshot 1]()
 ![Screenshot 2]()
