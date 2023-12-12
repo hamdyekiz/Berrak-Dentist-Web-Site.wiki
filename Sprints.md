@@ -77,7 +77,7 @@
 **Point Completion Logic**: We decided to complete a 98-story point in this sprint. Because we easily completed the 90-story point works in the first sprint. So that we decided to complete total of 98 story point works. In addition, our midterm exams will start in the 3rd sprint of our project and it will not be possible to complete enough story points in that sprint. That's why we decided to complete more story points in this sprint compared to the previous sprint.
 
 **Daily Scrum**: 
-![Sprint 1 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+![Sprint 2 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
 
 **Sprint Backlog**: 
 ![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
@@ -144,7 +144,7 @@
 
 
 **Daily Scrum**: 
-![Sprint 1 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+![Sprint 3 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
 
 **Sprint Backlog**: 
 ![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
@@ -171,7 +171,7 @@
 ![Screenshot 5]()
 
 
-**Back-End**: [Video]()
+**Back-End**: [Video](https://drive.google.com/file/d/1QzlXyIh5o5OfYaT3xiYBMYNvAQ6GwTyQ/view)
 
 ![Screenshot 1]()
 ![Screenshot 2]()
