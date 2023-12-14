@@ -246,7 +246,7 @@ We decided to complete 97 story points in this sprint because the average comple
 ![Sprint 4 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
 
 ## **Sprint Backlog** 
-![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
+![**Sprint Backlog]()
 
 ## **Burndown Chart** 
 ![Burndown Chart]()
@@ -267,7 +267,7 @@ We decided to complete 97 story points in this sprint because the average comple
 ## **Project Status**
 
 ### **Front-End**
-- [Front-End Video](https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
+- [Front-End Video]()
 
 ![Screenshot 1]()
 ![Screenshot 2]()
@@ -277,7 +277,7 @@ We decided to complete 97 story points in this sprint because the average comple
 
 
 ### **Back-End** 
--[Back-End Video](https://drive.google.com/file/d/1QzlXyIh5o5OfYaT3xiYBMYNvAQ6GwTyQ/view)
+-[Back-End Video]()
 
 ![Screenshot 1]()
 ![Screenshot 2]()
