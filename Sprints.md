@@ -53,7 +53,7 @@
 ![Screenshot 8](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/if_wrong_auth.png)
 ![Screenshot 9](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Back-End%20Files/information_mail.jpg)
 
-## **Sprint Review Participants:** 
+## **Sprint Review Participants** 
 - [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
 - [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
 - [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
@@ -127,7 +127,7 @@
 ![Screenshot 8]()
 ![Screenshot 9]()
 
-## **Sprint Review Participants:** 
+## **Sprint Review Participants** 
 - [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
 - [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
 - [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
@@ -153,7 +153,7 @@
 - lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 - lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 
-## **Story point estimated to be completed within this sprint**: 
+## **Story point estimated to be completed within this sprint** 
 - 98 points
 
 ## **Point Completion Logic**
@@ -177,9 +177,9 @@
 ![Cumulative Flow Diagram]()
 
 
-## **Project Status**: 
+## **Project Status**
 
-### **Front-End**:
+### **Front-End**
 - [Front-End Video](https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
 
 ![Screenshot 1]()
@@ -189,7 +189,7 @@
 ![Screenshot 5]()
 
 
-### **Back-End**: 
+### **Back-End** 
 -[Back-End Video](https://drive.google.com/file/d/1QzlXyIh5o5OfYaT3xiYBMYNvAQ6GwTyQ/view)
 
 ![Screenshot 1]()
@@ -202,20 +202,95 @@
 ![Screenshot 8]()
 ![Screenshot 9]()
 
-## **Sprint Review Participants:** 
+## **Sprint Review Participants** 
 - [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
 - [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
 - [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
 - [Abdullah Enes Patır](https://github.com/enespatir07)  Front-End Developer
-- [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer* * 
+- [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
   
-## **Sprint Review**: 
+## **Sprint Review**
 - lorem ipsum
 - lorem ipsum
  
-## **Sprint Retrospective:**
+## **Sprint Retrospective**
 - lorem ipsum
 - lorem ipsum
 
-## **Additional Notes:**
+## **Additional Notes**
+- You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
+
+# Sprint 4
+
+## **Sprint Notes**
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+
+## **Story point estimated to be completed within this sprint**: 
+- 98 points
+
+## **Point Completion Logic**
+- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+
+
+## **Daily Scrum**
+![Sprint 4 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+
+## **Sprint Backlog** 
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
+
+## **Burndown Chart** 
+![Burndown Chart]()
+
+## **Burnup Chart**
+![Burnup Chart]()
+[Burnup PDF]()
+
+## **Cumulative Flow Diagram**
+![Cumulative Flow Diagram]()
+
+
+## **Project Status**
+
+### **Front-End**
+- [Front-End Video](https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
+
+![Screenshot 1]()
+![Screenshot 2]()
+![Screenshot 3]()
+![Screenshot 4]()
+![Screenshot 5]()
+
+
+### **Back-End** 
+-[Back-End Video](https://drive.google.com/file/d/1QzlXyIh5o5OfYaT3xiYBMYNvAQ6GwTyQ/view)
+
+![Screenshot 1]()
+![Screenshot 2]()
+![Screenshot 3]()
+![Screenshot 4]()
+![Screenshot 5]()
+![Screenshot 6]()
+![Screenshot 7]()
+![Screenshot 8]()
+![Screenshot 9]()
+
+## **Sprint Review Participants** 
+- [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
+- [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
+- [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
+- [Abdullah Enes Patır](https://github.com/enespatir07)  Front-End Developer
+- [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
+  
+## **Sprint Review** 
+- lorem ipsum
+- lorem ipsum
+ 
+## **Sprint Retrospective**
+- lorem ipsum
+- lorem ipsum
+
+## **Additional Notes**
 - You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
