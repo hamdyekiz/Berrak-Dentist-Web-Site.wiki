@@ -86,32 +86,37 @@
 - We decided to complete a 98-story point in this sprint. Because we easily completed the 90-story point works in the first sprint. So that we decided to complete total of 98 story point works. In addition, our midterm exams will start in the 3rd sprint of our project and it will not be possible to complete enough story points in that sprint. That's why we decided to complete more story points in this sprint compared to the previous sprint.
 
 ## **Daily Scrum**
-![Sprint 2 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+![Sprint 2 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Daily%20Scrums/daily%20scrum%202.PNG)
 
 ## **Sprint Backlog**
-![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlog.PNG)
 
 ## **Burndown Chart**
-![Burndown Chart]()
+![Burndown Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/burndown%20chart%202.PNG)
 
 ## **Burnup Chart**
-![Burnup Chart]()
-[Burnup PDF]()
+![Burnup Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/burnup%20chart%202.PNG)
+[Burnup PDF](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/burnup%20chart%20pdf%202.pdf)
 
 ## **Cumulative Flow Diagram** 
-![Cumulative Flow Diagram]()
+![Cumulative Flow Diagram](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/cumulative%20flow%20chart%202.PNG)
 
+## **Average Velocity of Sprints** 
+- The average velocity of the first two sprints is 94 story points.
+
+![Velocity Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/velocity%20chart%202.PNG)
 
 ## **Project Status**
 
 ### **Front-End**
 - [Front-End Video](https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
 
-![Screenshot 1]()
-![Screenshot 2]()
-![Screenshot 3]()
-![Screenshot 4]()
-![Screenshot 5]()
+![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Front-End%20Files/Screenshot_10.png)
+![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Front-End%20Files/6eff4bca-a82b-4ef0-9d99-0f4cb21a5d41.jpg)
+![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Front-End%20Files/1.PNG)
+![Screenshot 4](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Front-End%20Files/2.PNG)
+![Screenshot 5](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Front-End%20Files/3.PNG)
+
 
 
 ### **Back-End**
@@ -135,12 +140,13 @@
 - [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
   
 ## **Sprint Review** 
-- lorem ipsum
-- lorem ipsum
+- At the end of this sprint, the front-end and back-end parts of the admin panel login were completed. In addition, front-end back-end integration of the work we did in the first sprint was done.
+- 98 point story points has been completed.
  
 ## **Sprint Retrospective**
-- lorem ipsum
-- lorem ipsum
+- It was emphasized that communication within the team should continue in this way.
+- It was stated that it is important to spread the tasks given in the sprint over time.
+- It was discussed that the feedback we received from our customer.
 
 ## **Additional Notes**
 - You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
@@ -148,45 +154,47 @@
 # Sprint 3
 
 ## **Sprint Notes**
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- On the front-end, it was decided to continue the admin panel page of the site and to apply the feedback received from the customer to the project.
+- On the back-end side, it was decided to make the database side of the users such as, assistant, dentist, admin, and super admin in the system .
+- Our main goal for this sprint is to build the database side of the system. To integrate the feedback we received from our customers in the previous sprint into the system.
+- Also start the front-end back-end integration of the admin login page.
 
 ## **Story point estimated to be completed within this sprint** 
-- 98 points
+- 99 points
 
 ## **Point Completion Logic**
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-
+- In this sprint we decided to complete 99 story points because the average completed story point of our first two sprints was 94 points and we easily completed each sprints. Even though most of this sprint will be midterms, we decided to complete total of 99 story points so that we can understand how much story point work we can do during exam week. 
 
 ## **Daily Scrum**
-![Sprint 3 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+![Sprint 3 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Daily%20Scrums/daily%20scrum%203.PNG)
 
 ## **Sprint Backlog** 
-![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Reports/sprint%202%20backlogs.PNG)
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Reports/backlog%203.PNG)
 
 ## **Burndown Chart** 
-![Burndown Chart]()
+![Burndown Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Reports/burndown%20chart%203.PNG)
 
 ## **Burnup Chart**
-![Burnup Chart]()
-[Burnup PDF]()
+![Burnup Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Reports/burnup%20chart%203.PNG)
+[Burnup PDF](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Reports/burnup%20chart%20pdf%203.pdf)
 
 ## **Cumulative Flow Diagram**
-![Cumulative Flow Diagram]()
+![Cumulative Flow Diagram](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Reports/CUMULAT%C4%B0VE%20FLOW%20CHART%203.PNG)
 
+## **Average Velocity of Sprints** 
+- The average velocity of the first three sprints is 95 story points.
+
+![Velocity Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Reports/VELOCITY%20CHART%203.PNG)
 
 ## **Project Status**
 
 ### **Front-End**
 - [Front-End Video](https://drive.google.com/file/d/1OPjzmuyjKHQ6DxXQz7-JwDH9FosQs9Ym/view?usp=sharing)
 
-![Screenshot 1]()
-![Screenshot 2]()
-![Screenshot 3]()
-![Screenshot 4]()
-![Screenshot 5]()
+![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Front-End%20Files/01cccc42-a981-4268-83a6-98a3340bddd0.jpg)
+![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Front-End%20Files/0cd04484-276f-4d2c-aaba-d9b73138afed.jpg)
+![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Front-End%20Files/49f3e784-5716-42f4-b137-8cdc580e15c1.jpg)
+![Screenshot 4](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Front-End%20Files/d0195332-cd43-490f-b371-060d1fc27432.jpg)
 
 
 ### **Back-End** 
@@ -210,12 +218,13 @@
 - [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
   
 ## **Sprint Review**
-- lorem ipsum
-- lorem ipsum
+- At the end of this sprint, we implemented the front-end feedback provided by our customer, started and completed the system's user database work. Front-end backend integration of the admin login page has been started.
+- 99 point story points has been completed.
  
 ## **Sprint Retrospective**
-- lorem ipsum
-- lorem ipsum
+- It was emphasized that communication within the team should continue in this way.
+- Since we had midterm exams in this sprint, we could not spread the tasks throughout the sprint. Instead, we completed tasks on certain days, which is not healthy for a project. Therefore, it was decided to reduce the story point tasks during the exam week.
+-  It was discussed that the feedback we received from our customer.
 
 ## **Additional Notes**
 - You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
@@ -223,17 +232,14 @@
 # Sprint 4
 
 ## **Sprint Notes**
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.
+- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.
 
 ## **Story point estimated to be completed within this sprint**: 
-- 98 points
+- 97 points
 
 ## **Point Completion Logic**
-- lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
-
+We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
 
 ## **Daily Scrum**
 ![Sprint 4 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
@@ -250,6 +256,11 @@
 
 ## **Cumulative Flow Diagram**
 ![Cumulative Flow Diagram]()
+
+## **Average Velocity of Sprints** 
+- The average velocity of the first two sprints is X story points.
+
+![Velocity Chart]()
 
 
 ## **Project Status**
@@ -278,11 +289,7 @@
 ![Screenshot 9]()
 
 ## **Sprint Review Participants** 
-- [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
-- [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
-- [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
-- [Abdullah Enes Patır](https://github.com/enespatir07)  Front-End Developer
-- [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
+- lorem ipsum 
   
 ## **Sprint Review** 
 - lorem ipsum
