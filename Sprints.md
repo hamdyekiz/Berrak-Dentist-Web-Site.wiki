@@ -227,7 +227,7 @@
 -  It was discussed that the feedback we received from our customer.
 
 ## **Additional Notes**
-- You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
+- You can find more images and files of the third sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Third%20Sprint%20Files).
 
 # Sprint 4
 
@@ -300,4 +300,4 @@ We decided to complete 97 story points in this sprint because the average comple
 - lorem ipsum
 
 ## **Additional Notes**
-- You can find more images and files of the second sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Second%20Sprint%20Files).
+- You can find more images and files of the fourth sprint from the [link]().
