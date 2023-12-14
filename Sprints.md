@@ -5,9 +5,11 @@
 - On the back-end side, it is decided to complete the appointment request creation (e-mail verification, temp-mail control, etc.) parts.
 - Our main goal for this sprint is to make the basics of the website features available to the user by the end of this sprint.
 
-## **Story point estimated to be completed within this sprint**: 90 points
+## **Story point estimated to be completed within this sprint**: 
+- 90 points
 
-## **Point Completion Logic**: In this sprint, we decided to complete total of 90 story point works. Because we are in the process of getting used to and learning the technologies we will use to develop our project. Also, we have a lot of free time in this sprint in terms of midterms and homework assignments.
+## **Point Completion Logic**: 
+- In this sprint, we decided to complete total of 90 story point works. Because we are in the process of getting used to and learning the technologies we will use to develop our project. Also, we have a lot of free time in this sprint in terms of midterms and homework assignments.
 
 ## **Daily Scrum**: 
 ![Sprint 1 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
