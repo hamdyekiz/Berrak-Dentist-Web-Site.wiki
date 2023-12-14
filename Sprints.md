@@ -234,6 +234,7 @@
 ## **Sprint Notes**
 - On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.
 - On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.
+- At the end of this sprint, we decided to deploy the website.
 
 ## **Story point estimated to be completed within this sprint**: 
 - 97 points
