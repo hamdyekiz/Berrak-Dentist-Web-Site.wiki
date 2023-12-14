@@ -64,11 +64,11 @@
 - At the end of this sprint, the web interface that the user sees was finished. Additionally, the back-end part of the form filled out by the user was completed.
 - 90 point story points has been completed.
 
-## **Sprint Retrospective:**
+## **Sprint Retrospective**
 - It was emphasized that communication within the team should continue in this way.
 - It was emphasized that the to-do, in progress and done sections on the Kanban board should be filled in on time.
 
-## **Additional Notes:**
+## **Additional Notes**
 - You can find more images and files of the first sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/First%20Sprint%20Files).
 
 # Sprint 2
