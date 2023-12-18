@@ -123,15 +123,20 @@
 - [Back-End Video](https://youtu.be/EHKrg3OJouA)
 
 ![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/1.jpg)
+
 ![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/2.jpg)
+
 ![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/3.jpg)
 ![Screenshot 4](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/4.jpg)
 ![Screenshot 5](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/5.jpg)
 ![Screenshot 6](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/6.jpg)
 ![Screenshot 7](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/7.jpg)
 ![Screenshot 8](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/8.jpg)
+
 ![Screenshot 9](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/9.jpg)
+
 ![Screenshot 10](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/10.jpg)
+
 ![Screenshot 11](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/11.jpg)
 ![Screenshot 12](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/12.jpg)
 ![Screenshot 13](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Second%20Sprint%20Files/Back-End%20Files/13.jpg)
@@ -208,7 +213,9 @@
 
 ![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Back-End%20Files/1.jpg)
 ![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Back-End%20Files/2.jpg)
+
 ![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Back-End%20Files/3.jpg)
+
 ![Screenshot 4](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Back-End%20Files/4.jpg)
 ![Screenshot 5](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Back-End%20Files/5.jpg)
 ![Screenshot 6](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Third%20Sprint%20Files/Back-End%20Files/6.jpg)
@@ -249,7 +256,7 @@
 We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
 
 ## **Daily Scrum**
-![Sprint 4 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/First%20Sprint%20Files/Daily%20Scrums/daily%20scrum.PNG)
+![Sprint 4 Daily Scrum]()
 
 ## **Sprint Backlog** 
 ![**Sprint Backlog]()
