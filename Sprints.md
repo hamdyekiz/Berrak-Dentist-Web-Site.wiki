@@ -276,21 +276,115 @@ We decided to complete 97 story points in this sprint because the average comple
 
 ![Velocity Chart]()
 
+## **Sprint Review Participants** 
+- [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
+- [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
+- [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
+- [Abdullah Enes Patır](https://github.com/enespatir07)  Front-End Developer
+- [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
+  
+## **Sprint Review** 
+- lorem ipsum
+- lorem ipsum
+ 
+## **Sprint Retrospective**
+- lorem ipsum
+- lorem ipsum
+
+## **Additional Notes**
+- You can find more images and files of the fourth sprint from the [link]().
+
+# Sprint 5
+
+## **Sprint Notes**
+- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.
+- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.
+- At the end of this sprint, we decided to deploy the website.
+
+## **Story point estimated to be completed within this sprint**: 
+- 97 points
+
+## **Point Completion Logic**
+We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
+
+## **Daily Scrum**
+![Sprint 5 Daily Scrum]()
+
+## **Sprint Backlog** 
+![**Sprint Backlog]()
+
+## **Burndown Chart** 
+![Burndown Chart]()
+
+## **Burnup Chart**
+![Burnup Chart]()
+[Burnup PDF]()
+
+## **Cumulative Flow Diagram**
+![Cumulative Flow Diagram]()
+
+## **Average Velocity of Sprints** 
+- The average velocity of the first two sprints is X story points.
+
+![Velocity Chart]()
+
+
+## **Sprint Review Participants** 
+- [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
+- [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
+- [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
+- [Abdullah Enes Patır](https://github.com/enespatir07)  Front-End Developer
+- [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
+  
+## **Sprint Review** 
+- lorem ipsum
+- lorem ipsum
+ 
+## **Sprint Retrospective**
+- lorem ipsum
+- lorem ipsum
+
+## **Additional Notes**
+- You can find more images and files of the fourth sprint from the [link]().
+
+# Sprint 6 (Final Sprint)
+
+## **Sprint Notes**
+- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.
+- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.
+- At the end of this sprint, we decided to deploy the website.
+
+## **Story point estimated to be completed within this sprint**: 
+- 97 points
+
+## **Point Completion Logic**
+We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
+
+## **Daily Scrum**
+![Sprint 6 Daily Scrum]()
+
+## **Sprint Backlog** 
+![**Sprint Backlog]()
+
+## **Burndown Chart** 
+![Burndown Chart]()
+
+## **Burnup Chart**
+![Burnup Chart]()
+[Burnup PDF]()
+
+## **Cumulative Flow Diagram**
+![Cumulative Flow Diagram]()
+
+## **Average Velocity of Sprints** 
+- The average velocity of the first two sprints is X story points.
+
+![Velocity Chart]()
+
 
 ## **Project Status**
 
-### **Front-End**
-- [Front-End Video]()
-
-![Screenshot 1]()
-![Screenshot 2]()
-![Screenshot 3]()
-![Screenshot 4]()
-![Screenshot 5]()
-
-
-### **Back-End** 
--[Back-End Video]()
+- [Project Video]()
 
 ![Screenshot 1]()
 ![Screenshot 2]()
@@ -301,9 +395,18 @@ We decided to complete 97 story points in this sprint because the average comple
 ![Screenshot 7]()
 ![Screenshot 8]()
 ![Screenshot 9]()
+![Screenshot 10]()
+![Screenshot 11]()
+![Screenshot 12]()
+![Screenshot 13]()
+![Screenshot 14]()
 
 ## **Sprint Review Participants** 
-- lorem ipsum 
+- [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
+- [Ömer Sarıçam](https://github.com/OmerSaricam)  Product Owner / Back-End Developer
+- [Muhammed Yasir Güneş](https://github.com/yasirgunes)  Back-End Developer
+- [Abdullah Enes Patır](https://github.com/enespatir07)  Front-End Developer
+- [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
   
 ## **Sprint Review** 
 - lorem ipsum
