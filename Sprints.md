@@ -384,7 +384,7 @@ We decided to complete 89 story points in this sprint because the average comple
 ## **Project Status**
 
 - [Project Video]()
-### **Screenshot of the Project**
+### **Screenshots of the Project**
 ![Screenshot 1](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/project%20files/1.PNG)
 ![Screenshot 2](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/project%20files/2.PNG)
 ![Screenshot 3](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/project%20files/3.PNG)
