@@ -256,25 +256,25 @@
 We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
 
 ## **Daily Scrum**
-![Sprint 4 Daily Scrum]()
+![Sprint 4 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Daily%20Scrums/daily%20scrum%204.PNG)
 
 ## **Sprint Backlog** 
-![**Sprint Backlog]()
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Reports/sprint%20backlog%204.PNG)
 
 ## **Burndown Chart** 
-![Burndown Chart]()
+![Burndown Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Reports/burndown%20chart%204.PNG)
 
 ## **Burnup Chart**
-![Burnup Chart]()
-[Burnup PDF]()
+![Burnup Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Reports/burnup%20chart%204.PNG)
+[Burnup PDF](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Reports/burnup%20chart%20pdf%204.pdf)
 
 ## **Cumulative Flow Diagram**
-![Cumulative Flow Diagram]()
+![Cumulative Flow Diagram](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Reports/cumulative%20flow%204.PNG)
 
 ## **Average Velocity of Sprints** 
-- The average velocity of the first two sprints is X story points.
+- The average velocity of the first fourth sprints is 98.5 story points.
 
-![Velocity Chart]()
+![Velocity Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Reports/velecotiy%20chart%204.png)
 
 ## **Sprint Review Participants** 
 - [Hamdi Ekiz](https://github.com/hamdyekiz)  Scrum Master 
@@ -292,41 +292,40 @@ We decided to complete 97 story points in this sprint because the average comple
 - lorem ipsum
 
 ## **Additional Notes**
-- You can find more images and files of the fourth sprint from the [link]().
+- You can find more images and files of the fourth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Fourth%20Sprint%20Files).
 
 # Sprint 5
 
 ## **Sprint Notes**
-- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.
-- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.
-- At the end of this sprint, we decided to deploy the website.
+- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project. LOREM IPSUM
+- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel. LOREM IPSUM
+- At the end of this sprint, we decided to deploy the website. LOREM IPSUM
 
 ## **Story point estimated to be completed within this sprint**: 
-- 97 points
+- 110 points
 
 ## **Point Completion Logic**
-We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
-
+We decided to complete 110 story points in this sprint because the average completed story score of our first three sprints was 98.5 points and we easily completed our tasks in every sprint except the last sprint. LOREM IPSUM
 ## **Daily Scrum**
-![Sprint 5 Daily Scrum]()
+![Sprint 5 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Daily%20Scrums/daily%20scrum%205.PNG)
 
 ## **Sprint Backlog** 
-![**Sprint Backlog]()
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Reports/sprint%20backlog%205.PNG)
 
 ## **Burndown Chart** 
-![Burndown Chart]()
+![Burndown Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Reports/burndown%20chart%205.PNG)
 
 ## **Burnup Chart**
-![Burnup Chart]()
-[Burnup PDF]()
+![Burnup Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Reports/burnup%20chart%205.PNG)
+[Burnup PDF](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Reports/burnup%20chart%20pdf%205.pdf)
 
 ## **Cumulative Flow Diagram**
-![Cumulative Flow Diagram]()
+![Cumulative Flow Diagram](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Reports/cumulative%20flow%205.PNG)
 
 ## **Average Velocity of Sprints** 
-- The average velocity of the first two sprints is X story points.
+- The average velocity of the first fifth sprints is 102.4 story points.
 
-![Velocity Chart]()
+![Velocity Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Reports/velecotiy%20chart%205.png)
 
 
 ## **Sprint Review Participants** 
@@ -345,47 +344,62 @@ We decided to complete 97 story points in this sprint because the average comple
 - lorem ipsum
 
 ## **Additional Notes**
-- You can find more images and files of the fourth sprint from the [link]().
+- You can find more images and files of the fourth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Fifth%20Sprint%20Files).
 
 # Sprint 6 (Final Sprint)
 
 ## **Sprint Notes**
-- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.
-- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.
-- At the end of this sprint, we decided to deploy the website.
+- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.  LOREM IPSUM
+- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.  LOREM IPSUM
+- At the end of this sprint, we decided to deploy the website.  LOREM IPSUM
 
 ## **Story point estimated to be completed within this sprint**: 
-- 97 points
+- 89 points
 
 ## **Point Completion Logic**
-We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
+We decided to complete 89 story points in this sprint because the average completed story score of our first sixth sprints was 102.4 points and we easily completed our tasks in every sprint. LOREM IPSUM
 
 ## **Daily Scrum**
-![Sprint 6 Daily Scrum]()
+![Sprint 6 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Daily%20Scrums/daily%20scrum%206.PNG)
 
 ## **Sprint Backlog** 
-![**Sprint Backlog]()
+![**Sprint Backlog](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Reports/sprint%20backlog%206.PNG)
 
 ## **Burndown Chart** 
-![Burndown Chart]()
+![Burndown Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Reports/burndown%20chart%206.PNG)
 
 ## **Burnup Chart**
-![Burnup Chart]()
-[Burnup PDF]()
+![Burnup Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Reports/burnup%20chart%206.PNG)
+[Burnup PDF](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Reports/burnup%20chart%20pdf%206.pdf)
 
 ## **Cumulative Flow Diagram**
-![Cumulative Flow Diagram]()
+![Cumulative Flow Diagram](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Reports/cumulative%20flow%206.PNG)
 
 ## **Average Velocity of Sprints** 
-- The average velocity of the first two sprints is X story points.
+- The average velocity of the first two sprints is 100 story points.
 
-![Velocity Chart]()
+![Velocity Chart](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Reports/velecotiy%20chart%206.PNG)
 
 
 ## **Project Status**
 
 - [Project Video]()
-
+### **Web**
+![Screenshot 1]()
+![Screenshot 2]()
+![Screenshot 3]()
+![Screenshot 4]()
+![Screenshot 5]()
+![Screenshot 6]()
+![Screenshot 7]()
+![Screenshot 8]()
+![Screenshot 9]()
+![Screenshot 10]()
+![Screenshot 11]()
+![Screenshot 12]()
+![Screenshot 13]()
+![Screenshot 14]()
+### **Mobile**
 ![Screenshot 1]()
 ![Screenshot 2]()
 ![Screenshot 3]()
@@ -417,4 +431,4 @@ We decided to complete 97 story points in this sprint because the average comple
 - lorem ipsum
 
 ## **Additional Notes**
-- You can find more images and files of the fourth sprint from the [link]().
+- You can find more images and files of the fourth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Sixth%20Sprint%20Files).
