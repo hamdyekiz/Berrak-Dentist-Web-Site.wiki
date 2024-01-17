@@ -253,8 +253,7 @@
 - 97 points
 
 ## **Point Completion Logic**
-We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint except the last sprint. In our last sprint, we had a little difficulty because we had midterms, but since we did not have midterms in this sprint, we can easily finish the task of 97 story points.
-
+We decided to complete 97 story points in this sprint because the average completed story score of our first three sprints was 95 points and we easily completed our tasks in every sprint. 
 ## **Daily Scrum**
 ![Sprint 4 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fourth%20Sprint%20Files/Daily%20Scrums/daily%20scrum%204.PNG)
 
@@ -284,12 +283,12 @@ We decided to complete 97 story points in this sprint because the average comple
 - [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
   
 ## **Sprint Review** 
-- lorem ipsum
-- lorem ipsum
+- Since our website shall be uploaded to the server in the second report, we uploaded the site to the server, but we left some tasks to the next sprint. We also did more story point work.
+- 107 point story points has been completed.
  
 ## **Sprint Retrospective**
-- lorem ipsum
-- lorem ipsum
+- It was emphasized that communication within the team should continue in this way.
+- It was discussed that the feedback we received from our customer.
 
 ## **Additional Notes**
 - You can find more images and files of the fourth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Fourth%20Sprint%20Files).
@@ -297,15 +296,14 @@ We decided to complete 97 story points in this sprint because the average comple
 # Sprint 5
 
 ## **Sprint Notes**
-- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project. LOREM IPSUM
-- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel. LOREM IPSUM
-- At the end of this sprint, we decided to deploy the website. LOREM IPSUM
+- On the front-end, it was decided to finalize the admin page of the website and apply the feedback received from the customer to the project. 
+- On the back-end, it was decided to finalize the admin page of the website and apply the feedback received from the customer to the project. Also to 
 
 ## **Story point estimated to be completed within this sprint**: 
 - 110 points
 
 ## **Point Completion Logic**
-We decided to complete 110 story points in this sprint because the average completed story score of our first three sprints was 98.5 points and we easily completed our tasks in every sprint except the last sprint. LOREM IPSUM
+We decided to complete 110 story points in this sprint because the average completed story score of our first three sprints was 98.5 points and we easily completed our tasks in every sprint.
 ## **Daily Scrum**
 ![Sprint 5 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Fifth%20Sprint%20Files/Daily%20Scrums/daily%20scrum%205.PNG)
 
@@ -336,28 +334,28 @@ We decided to complete 110 story points in this sprint because the average compl
 - [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
   
 ## **Sprint Review** 
-- lorem ipsum
-- lorem ipsum
+- All work in the admin panel is finished. Additionally, some extra story point work was done.
+- 118 point story points has been completed.
  
 ## **Sprint Retrospective**
-- lorem ipsum
-- lorem ipsum
+- It was emphasized that communication within the team should continue in this way.
+- It was discussed that the feedback we received from our customer.
 
 ## **Additional Notes**
-- You can find more images and files of the fourth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Fifth%20Sprint%20Files).
+- You can find more images and files of the fifth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Fifth%20Sprint%20Files).
 
 # Sprint 6 (Final Sprint)
 
 ## **Sprint Notes**
-- On the front-end, it was decided to finalize the appointments page on the admin panel page of the website and apply the feedback received from the customer to the project.  LOREM IPSUM
-- On the back-end side, it was decided to make the appointment forms filled out by the customer appear in the admin panel, and to process the database. Also to finish the appointment creation parts of the admin panel.  LOREM IPSUM
-- At the end of this sprint, we decided to deploy the website.  LOREM IPSUM
+- On the front-end, it was decided to complete the missing parts of the project, increasing user-friendly design, and the feedback we receive from the customer.
+- On the front-end, it was decided to done testing the website, fixing errors and the feedback we receive from the customer.
+- At the end of this sprint, we decided to finish our website. 
 
 ## **Story point estimated to be completed within this sprint**: 
 - 89 points
 
 ## **Point Completion Logic**
-We decided to complete 89 story points in this sprint because the average completed story score of our first sixth sprints was 102.4 points and we easily completed our tasks in every sprint. LOREM IPSUM
+We decided to complete 89 story points in this sprint because the average completed story score of our first sixth sprints was 102.4 points and we easily completed our tasks in every sprint. Also, since we had final exams and there was not much left to do, we decided to do a job worth this many points.
 
 ## **Daily Scrum**
 ![Sprint 6 Daily Scrum](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/blob/main/Project%20Management/Sixth%20Sprint%20Files/Daily%20Scrums/daily%20scrum%206.PNG)
@@ -415,12 +413,11 @@ We decided to complete 89 story points in this sprint because the average comple
 - [Berkehan Burak Şahin](https://github.com/Berkehan1)  Front-End Developer
   
 ## **Sprint Review** 
-- lorem ipsum
-- lorem ipsum
+- The project was completed successfully.
+- 89 point story points has been completed.
  
 ## **Sprint Retrospective**
-- lorem ipsum
-- lorem ipsum
+- Feedback was received regarding the project process.
 
 ## **Additional Notes**
-- You can find more images and files of the fourth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Sixth%20Sprint%20Files).
+- You can find more images and files of the sixth sprint from the [link](https://github.com/hamdyekiz/Berrak-Dentist-Web-Site/tree/main/Project%20Management/Sixth%20Sprint%20Files).
